@@ -49,3 +49,5 @@
 }
 .blank.short { min-width: .4in; }
 .p-level { break-after: avoid; page-break-after: avoid; }
+
+.code-block { display: block; margin: 4px 0; padding: 4px 8px; white-space: pre; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 10pt; border-left: 3px solid #999; }
