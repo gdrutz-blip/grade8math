@@ -8,7 +8,7 @@
 
   // ---------- Story pieces ----------
   var CREW = ["Isaac", "Greta", "Pablo", "Wren", "Anwar", "Dev", "Tamsin", "Odalys", "Bram", "Zara",
-    "Jordan", "Priya", "Nadia", "Leo", "Amara", "Kofi", "Orla", "Kaito", "Mina", "Theo"];
+    "Jordan", "Priya", "Nadia", "Leo", "Amara", "Kofi", "Orla", "Kaito", "Mina", "Rafael"];
   var PLACES = ["garden bay", "solar field", "landing pad", "greenhouse floor", "storage room", "dome floor", "rover garage"];
 
   function c(x, dp) { return F.num(x, dp === undefined ? 4 : dp); }
