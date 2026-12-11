@@ -20,12 +20,13 @@ Plain HTML, CSS and JavaScript — no build step.
 | `units/unit1.js` | Unit 1 Number Systems (Roz's Moon Base) |
 | `units/unit2.js` | Unit 2 Operations with Rational Numbers (Sana's Movie Night) |
 | `units/unit3.js` | Unit 3 Proportional Relationships, Rates and Percentages (Zuri's Smoothie Truck) |
+| `units/unit4.js` | Unit 4 Patterns, Algebra and Coding (Pixie's Pixels) |
 | `tests/check-templates.js` | Generates thousands of questions per template and checks the answers |
 
 ## Adding a unit later
 
-1. Copy `units/unit3.js` to `units/unit4.js`, change `id`, `number`, `title`, lessons and templates.
-2. Add `"units/unit4.js"` to the list in `units/index.js`.
+1. Copy `units/unit4.js` to `units/unit5.js`, change `id`, `number`, `title`, lessons and templates.
+2. Add `"units/unit5.js"` to the list in `units/index.js`.
 3. Run `node tests/check-templates.js` (optional, needs Node) to check every template.
 
 ## Turning on GitHub Pages (one time)
